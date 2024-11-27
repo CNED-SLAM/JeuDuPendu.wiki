@@ -18,7 +18,7 @@ btnUnique = new Button();
 </code></pre>
 
 <h3>Intégrer dans une zone d’affichage</h3>
-Pour que l’objet soit visible, il faut l’intégrer soit directement dans le formulaire, soit dans un conteneur (un groupe de contrôles, un panel…). Ce code et les codes suivant peuvent être placés dans n'importe quel méthode mais doivent s'exécuter avant l'utilisation de l'objet.
+Pour que l’objet soit visible, il faut l’intégrer soit directement dans le formulaire, soit dans un conteneur (un groupe de contrôles, un panel…). Ce code et les codes suivant peuvent être placés dans n'importe quelle méthode mais doivent s'exécuter avant l'utilisation de l'objet.
 
 <pre><code>// ajout du bouton dans la zone d'affichage
 Controls.Add(btnUnique);
@@ -36,7 +36,7 @@ btnUnique.Size = new Size(75, 23);
 Comme n’importe quel objet graphique créé directement dans l’interface, il est possible de manipuler l’objet dans le code : gérer les propriétés et les méthodes.
 
 <pre><code>// exemples de modification de propriétés de l'objet dans le code
-btnUnique.TabIndex = 1;
+btnUnique.TabIndex = 2;
 btnUnique.Text = "Unique";
 </code></pre>
 
@@ -76,7 +76,7 @@ Voici un exemple de module qui va générer plusieurs boutons radios, insérés 
         // déclaration et création d'un bouton radio
         RadioButton btr = new RadioButton();
         // ajout du bouton radio dans le groupe
-        grbChiox.Controls.Add(btr);
+        grbChoix.Controls.Add(btr);
         // position
         btr.Location = new Point(10, 19 + 23*k);
         // texte
@@ -94,9 +94,9 @@ Pour récupérer des caractéristiques d’un objet en particulier, il faut util
 <pre><code>private void btr_Click(object sender, EventArgs e)
 {
     // récupération de l'objet concerné par le clic
-    RadioButton chbLettre = (RadioButton)sender;
+    RadioButton cbrLettre = (RadioButton)sender;
     // Affiche la lettre dans la zone de texte
-    txtMessage.Text = chbLettre.Text;
+    txtMessage.Text = cbrLettre.Text;
 }
 </code></pre>
 
